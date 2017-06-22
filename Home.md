@@ -7,8 +7,17 @@ KNN, Naive Bayes, Support Vector Machines (polynomial) and Logistic Regression. 
 ![Naive Bayes](https://github.com/coderarchitect/python_ml_Iris/blob/master/Naive%20Bayes-Gaussian.JPG)![Support Vector Machine](https://github.com/coderarchitect/python_ml_Iris/blob/master/Classification-SVM.JPG)
 
 Accuracy values are as follows:
-Naive Bayes, KNN and Logistic Regression: 0.9
-SVM: 1.0
+ - Naive Bayes: 0.9
+ - KNN: 0.9
+ - Logistic Regression: 0.9
+ - SVM: 1.0
 
 Training/Test split is 140/10 out of the total of 150 rows. 
 So, basically these models classify data in test set quite accurately, and SVM has the highest accuracy.
+
+It is pretty simple to add more classifiers through code to this dataset:
+* 1. Create a new classification model (line ~78-81).
+* 2. Include (append) your classification model instance to the 'fittedModels' list on line 86.
+* 3. Include (append) title for the newly included model in 'titles' list, corresponding to the order in the 'fittedModels' list
+
+Go ahead and try out other classification models to the code.
