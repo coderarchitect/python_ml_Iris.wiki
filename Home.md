@@ -13,7 +13,8 @@ Accuracy values are as follows:
  - SVM: 1.0
 
 Training/Test split is 140/10 out of the total of 150 rows. 
-So, basically these models classify data in test set quite accurately, and SVM has the highest accuracy.
+So, basically these models classify data in test set quite accurately, though SVM has the highest accuracy.
+KNN uses 15 nearest neighbors in this case and is a bit wiggly. 
 
 It is pretty simple to add more classifiers through code to this dataset:
 * 1. Create a new classification model (line ~78-81).
