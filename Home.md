@@ -16,7 +16,7 @@ Training/Test split is 140/10 out of the total of 150 rows.
 So, basically these models classify data in test set quite accurately, though SVM has the highest accuracy.
 KNN uses 15 nearest neighbors in this case and is a bit wiggly. 
 
-It is pretty simple to add more classifiers through code to this dataset:
+In source file IrisDataModelClassification.py, it is pretty simple to add more classifiers through code to this dataset:
 * 1. Create a new classification model (line ~78-81).
 * 2. Include (append) your classification model instance to the 'fittedModels' list on line 86.
 * 3. Include (append) title for the newly included model in 'titles' list, corresponding to the order in the 'fittedModels' list
